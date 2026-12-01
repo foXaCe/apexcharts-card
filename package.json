@@ -1,6 +1,6 @@
 {
   "name": "apexcharts-card",
-  "version": "2.6.31",
+  "version": "2.6.32",
   "description": "A Home Assistant Lovelace card using ApexCharts to render graphs",
   "type": "module",
   "main": "dist/apexcharts-card.js",
