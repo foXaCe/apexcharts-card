@@ -4,6 +4,13 @@
 
 * Fix the chart not rendering sometimes ([1c09cf6](https://github.com/RomRider/apexcharts-card/commit/1c09cf69704b1597fd875e152772e92f24f51636)), closes [#945](https://github.com/RomRider/apexcharts-card/issues/945)
 
+## [2.6.32](https://github.com/foXaCe/apexcharts-card/compare/v2.6.31...v2.6.32) (2026-12-01)
+
+
+### Dependencies
+
+* **deps:** lock file maintenance ([#260](https://github.com/foXaCe/apexcharts-card/issues/260)) ([0e72b14](https://github.com/foXaCe/apexcharts-card/commit/0e72b14550e3a3bb4bf9f18ae6c8962acc763ec8))
+
 ## [2.6.31](https://github.com/foXaCe/apexcharts-card/compare/v2.6.30...v2.6.31) (2026-11-20)
 
 
